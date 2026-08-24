@@ -1,0 +1,54 @@
+﻿# Unreal Engine generated folders
+Binaries/
+Build/
+Assets_Dashboard/
+Assets_Game/
+DerivedDataCache/
+Intermediate/
+.diversion/
+Packaged/
+Saved/
+.vs/
+
+# Visual Studio
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build artifacts
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Keep important Unreal files
+!*.uproject
+!Config/
+!Content/
+!Source/
+!Plugins/
+
+echo Assets_Game/github-recovery-codes.txt>>.gitignore
+git add .gitignore
+git commit -m "Ignore GitHub recovery codes"Assets_Game/github-recovery-codes.txt

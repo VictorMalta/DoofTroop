@@ -1,0 +1,16 @@
+10am tomorrow Boyan and Kasper
+Flowchart and Wireframe to Boyan
+0. Loading screen
+1. Waiting for next race
+2. Betting Overlay 
+3. Countdown (Empty)
+4. Race
+5. Payout 
+
+DoofTroop updates 
+Animation - Podium / Warmup 
+Physical Animation through control rig 
+Finish race fix
+Fist camera switch fix 
+Speed Boost boxes physics 
+Fix lamp-posts 
